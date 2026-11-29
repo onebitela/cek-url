@@ -1,0 +1,6 @@
+{"model_name":"Hist Gradient Boosting","threshold":0.7,"trained_at":"-",
+ "test_metrics":{"accuracy":0.9417,"precision":0.8780,"recall":0.8399,"f1":0.8585},
+ "confusion_matrix":{"tn":50226,"fp":1615,"fn":2215,"tp":11618},
+ "split":{"train":0,"val":0,"test":65674,"method":"-"},
+ "dataset":{"name":"-","doi":"-","n_raw":0,"n_clean":0,"n_legitimate":0,"n_phishing":0},
+ "feature_names":[], "test_comparison":[], "external_test":{"n":51273,"recall":0.7907}}
